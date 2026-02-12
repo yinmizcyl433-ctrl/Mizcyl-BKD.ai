@@ -1,0 +1,7 @@
+{
+  "name": "Mizcyl BKD.ai",
+  "description": "Enterprise-grade creative suite featuring high-fidelity STT, Document Reconstruction, Press Release Drafting, and Standard Project Proposals with brand integration.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
